@@ -1,0 +1,7 @@
+.mvn/
+mvnw*
+target/
+.vscode/
+*.pdf
+report.*
+screenshots/
